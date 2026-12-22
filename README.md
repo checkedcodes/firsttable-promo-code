@@ -35,6 +35,15 @@ No. It pays First Table booking fees only. The 50% off the food comes from the b
 **Can I use two codes?**
 No. Only one code goes on a new account. First Table's own public code, iamsmart, gives the same A$5.
 
+**Is there a 20% off First Table code?**
+I couldn't find one. First Table's promo code page offers $5 of credit, and its FAQs describe a single restaurant discount: half off the food. On $80 of food that is $40 off, against $16 with a 20% code.
+
+**Is the booking fee worth paying?**
+For a proper meal, yes. With a $10 fee and no credit you break even at $20 of food. Fees vary by restaurant, and drinks are never discounted.
+
+**How many people can come?**
+One to six, but each restaurant sets its own range, so check its listing.
+
 **Is there a First Table coupon code or discount code?**
 People use those names for the same thing: the promo code typed at sign-up.
 
