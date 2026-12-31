@@ -1,6 +1,6 @@
 # First Table Promo Code (December 2026)
 
-**Updated 25 December 2026: the current First Table promo code is logank26.**
+**Updated 28 December 2026: the current First Table promo code is logank26.**
 
 New First Table (firsttable.com.au) diners in Australia get **A$5 booking credit** when they type the code while creating an account. First Table calls it a promo code in the account and a referral code in its terms. It is the same code.
 
@@ -14,7 +14,7 @@ New First Table (firsttable.com.au) diners in Australia get **A$5 booking credit
 | Who can use it | Diners who have never had a First Table account |
 | Credit expires | 30 days after it is added |
 | What it pays for | Booking fees on the First Table website or app, not the meal |
-| Last checked | 25 December 2026 |
+| Last checked | 28 December 2026 |
 
 ## How to use it
 
